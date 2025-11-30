@@ -1,0 +1,2 @@
+# https-github.com-kkverma20022-beep-passwordChecker
+Password Strength visualizer Features: Live security checklist (length, uppercase lowercase, numbers special chars) Password stats (crack time entropy character count) Colorcoded strength bar (Weak → Fair → Good → Strong)  Built-in secure password generator 👁️ Show/hide password toggle 🔒 100% client-side - your password never leaves your browser
